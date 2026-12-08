@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     //switch 1, kode, film, dan harga//
+     let namapelanggan = String (prompt("Masukan nama pelanggan"))
+     let kodefilm = Number (prompt("masukan kode film"))
+     let namafilm = 0
+     let hargafilm = 0
+     let kodestudio = 0
+     let member = String (prompt("Masukan member"))
+     let biayatambahan = 0
+     let metodepembayaran = 0
+     let admin = 0
+     let diskontambahan = 0
+     switch (kodefilm){
+        case 1 :
+            namafilm = "petualangan galaksi";
+            hargafilm = 35000
+        break;    
+        case 2 :
+            namafilm = "Misteri malam"
+            hargafilm = 40000
+        break;    
+        case 3 :
+            namafilm = "Pahlawan nusantara"
+            hargafilm = 30000
+        break;
+        case 4 : 
+            namafilm = "Dunia fantasi"
+            hargafilm = 45000
+        break;    
+     }
+
+     // switch 2, kode,studio,biaya tambahan//
+     switch (kodestudio){
+            case 1 :
+                studio = "REGULER"
+                biayatambahan = 0;
+                break;
+            case 2:
+                studio = "PREMIUM"
+                biayatambahan = 20000;
+                break;
+            case 3:
+                studio = "VIP"
+                biayatambahan = 40000;
+                break;
+            default:
+                alert("Kode studio tidak ada")
+        }
+
+     // switch 3, metode pembayaran//
+        switch (metodepembayaran ){
+        case 1 :
+            admin = 1000
+            break;
+        case 2 :
+            admin = 2500;
+            break;
+        case 3:
+            admin = 5000
+            break;
+        default:
+            admin = 0
+        }     
+
+     //if else member dan jumlah tiket//
+     if (member === "GOLD" && jumlahtiket > 5) {
+            diskon = 0.1;
+        } else if (member === "SILVER") {
+            diskon = 0.1;
+        } else if (member === "REGULER") {
+            diskon = 0.05;
+        } else {
+            diskon = 0;
+        }
+
+     // hitung total harga tiket//
+     let totalhargatiket = jumlahtiket * hargafilm
+     // proses diskon, admin metode pembayaran + biaya layanan//
+     let totaldiskon = totalhargatiket - diskon;
+     // kondisi total diatas 300000//
+     if (totaldiskon > 300000){
+        diskontambahan = totaldiskon - 25000
+     }else{
+        diskontambahan = 0
+     }
+     //proses admin metode pembayaran + biaya//
+     let biayalayanan = jumlahtiket * 3000
+     // total akkhir//
+     let totalstrukakhir = totaldiskon + diskontambahan + biayalayanan + admin
+
+     alert ("====== STRUK PEMESANAN TIKET CINEMAX =====" + "\n" +
+        "namapelanggan"  + namapelanggan + "\n" +
+        "film" + namfilm + "\n" +
+        "studio" + studio +  "\n" +
+        "Jumlah Tiket : " + jumlahtiket + "\n" +
+        "Status Member : " + member + "\n" +
+        "Total harga Awal : " + totalhargatiket + "\n" +
+        "Diskon : " + totaldiskon + "\n" +
+        "Diskon Tambahan : " + diskontambahan + "\n" +
+        "Biaya Layanan : " + biayalayanan + "\n" +
+        "Biaya Admin : " + admin + "\n" +
+        "Total Bayar : " + totalstrukakhir + "\n" +
+        "Terima kasih telah memesan tiket di CineMax!"
+
+    )
+         
+      
+    </script>
+</body>
+</html>

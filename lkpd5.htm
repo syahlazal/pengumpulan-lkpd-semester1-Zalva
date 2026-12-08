@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //    // for no 1//
+    //    function nama (){
+    //         for (let i = 1; i >= 50; i++){
+    //    console.log (i)
+    //     }
+    //  }
+    //    nama ()    
+
+    //while no 1//
+//     function angka (){
+//      let i = 1
+//     while (i < 50){
+//         b ++
+//         console.log (`tampilkan angka i ${i}`)
+//     }
+// } angka ()
+
+    // do while//
+//     function angka (){
+//     let i = 1
+//     do {
+//         console.log (`tampilkan i ${i}`)
+//         i++
+//     }while (i <50)
+// }angka ()
+
+
+// no 2 for//
+// function roti (){
+// for (let i = 1; i <=50; i++){
+//     if ( i != i % 2 == 0 ){
+//         console.log (`genap $ {i}`)
+//     }else{
+//         console.log (`ganjil $ {i}`)
+//     }
+// }  
+// } roti () 
+
+//no 2 while//
+// function baju (){
+// let angka = 1
+// while (angka <50){
+//     angka++
+// if (angka % 2 != 0){
+//     console.log (`ganjil $ {angka}`)
+// } else{
+//     console.log (`genap $ {angka}`)
+// }   
+// }
+// }baju ()
+
+//no 2 do while//
+// function makanan () {
+// let donat =1;
+// do {
+//     if (donat % 2 !=0){
+//         console.log (`genap donat $ {donat}`)
+//     }else{
+//         console.log (`genap donat $ {donat}`)
+//     }
+//     donat++
+// }while (donat > 50)
+// }makanan ()
+
+
+//no 3//
+// for (let i = 1; i <=50; i++){
+//     if ( i % 2 === 0)
+//         console.log (i)
+// }
+
+// no 4//
+// for (let i = 1; i <= 50; i++) {
+//   if (i % 2 === 0) {
+//     console.log(i + " adalah genap");
+//   } else {
+//     console.log(i + " adalah ganjil");
+//   }
+// }
+
+//no 5//
+
+
+function hitungStatistikBilangan() {
+    const jumlahData = 20;
+
+    // Input bilangan pertama sebagai nilai patokan awal
+    let bilPertama = parseFloat(prompt("Masukkan bilangan ke-1:")) || 0;
+    let terbesar = bilPertama;
+    let terkecil = bilPertama;
+    let total = bilPertama;
+
+    // Perulangan untuk bilangan ke-2 sampai ke-20
+    for (let i = 2; i <= jumlahData; i++) {
+        let bil = parseFloat(prompt(`Masukkan bilangan ke-${i}:`)) || 0;
+        
+        total += bil;
+
+        if (bil > terbesar) {
+            terbesar = bil;
+        }
+        if (bil < terkecil) {
+            terkecil = bil;
+        }
+    }
+
+    let rataRata = total / jumlahData;
+
+    // Menampilkan hasil langsung di layar pakai alert
+    alert(
+        "=== HASIL PERHITUNGAN ===\n" +
+        "Bilangan Terbesar : " + terbesar + "\n" +
+        "Bilangan Terkecil : " + terkecil + "\n" +
+        "Rata-rata         : " + rataRata
+    );
+}
+
+try {
+    hitungStatistikBilangan()
+} catch (err) {
+    alert('error' + err.message)
+} finally {
+    alert('terimakasih')
+}
+    </script>
+</body>
+</html>

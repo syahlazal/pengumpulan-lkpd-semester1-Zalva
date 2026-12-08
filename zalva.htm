@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         function bacaKodePegawai(kode) {
+//     // 1. Proses pemecahan digit menggunakan operasi modulo (%) dan pembagian bulat (Math.floor)
+//     const nn = kode % 100;
+//     const sisa1 = Math.floor(kode / 100);
+
+//     const yyyy = sisa1 % 10000;
+//     const sisa2 = Math.floor(sisa1 / 10000);
+
+//     const mm = sisa2 % 100;
+//     const sisa3 = Math.floor(sisa2 / 100);
+
+//     const dd = sisa3 % 100;
+//     const g = Math.floor(sisa3 / 100);
+
+//     // 2. Proses konversi angka bulan ke nama bulan
+//     let namaBulan = "";
+//     switch (mm) {
+//         case 1:  namaBulan = "JANUARI"; break;
+//         case 2:  namaBulan = "FEBRUARI"; break;
+//         case 3:  namaBulan = "MARET"; break;
+//         case 4:  namaBulan = "APRIL"; break;
+//         case 5:  namaBulan = "MEI"; break;
+//         case 6:  namaBulan = "JUNI"; break;
+//         case 7:  namaBulan = "JULI"; break;
+//         case 8:  namaBulan = "AGUSTUS"; break;
+//         case 9:  namaBulan = "SEPTEMBER"; break;
+//         case 10: namaBulan = "OKTOBER"; break;
+//         case 11: namaBulan = "NOVEMBER"; break;
+//         case 12: namaBulan = "DESEMBER"; break;
+//         default: namaBulan = "TIDAK VALID";
+//     }
+
+//     // 3. Cetak hasil (Output)
+//     console.log("Kode Pegawai  : " + kode);
+//     console.log("Golongan      : " + g);
+//     console.log("Tanggal Lahir : " + dd + " " + namaBulan + " " + yyyy);
+//     console.log("Nomor Urut    : " + nn);
+// }
+
+// // --- Contoh Penggunaan ---
+// const inputKode = 22505197803;
+// bacaKodePegawai(inputKode);
+
+// function bacaKodePegawai(kode) {
+//     // 1. Proses pemecahan digit
+//     const nn = kode % 100;
+//     const sisa1 = Math.floor(kode / 100);
+
+//     const yyyy = sisa1 % 10000;
+//     const sisa2 = Math.floor(sisa1 / 10000);
+
+//     const mm = sisa2 % 100;
+//     const sisa3 = Math.floor(sisa2 / 100);
+
+//     const dd = sisa3 % 100;
+//     const g = Math.floor(sisa3 / 100);
+
+//     // 2. Array daftar nama bulan (indeks 0 dikosongkan agar indeks 1 = JANUARI)
+//     const daftarBulan = [
+//         "", "JANUARI", "FEBRUARI", "MARET", "APRIL", "MEI", "JUNI",
+//         "JULI", "AGUSTUS", "SEPTEMBER", "OKTOBER", "NOVEMBER", "DESEMBER"
+//     ];
+
+//     const namaBulan = daftarBulan[mm] || "TIDAK VALID";
+
+//     // 3. Cetak hasil
+//     console.log(`Golongan      : ${g}`);
+//     console.log(`Tanggal Lahir : ${dd} ${namaBulan} ${yyyy}`);
+//     console.log(`Nomor Urut    : ${nn}`);
+// }
+
+// // Contoh penggunaan
+// bacaKodePegawai(22505197803);
+
+// function dataPegawai() {
+//     let kode = prompt("Masukkan kode pegawai:")
+//     let golongan = kode.substring(0, 1)
+//     let tanggal = kode.substring(1, 3)
+//     let bulan = kode.substring(3, 5)
+//     let tahun = kode.substring(5, 9)
+//     let nomor = kode.substring(9, 11)
+
+//     let namaBulan = [
+//         "JANUARI", "FEBRUARI", "MARET",
+//         "APRIL", "MEI", "JUNI",
+//         "JULI", "AGUSTUS", "SEPTEMBER",
+//         "OKTOBER", "NOVEMBER", "DESEMBER"
+//     ]
+
+//     alert("Golongan: " + golongan +
+//           "\nTanggal lahir: " + tanggal +
+//           "\nBulan lahir: " + namaBulan[Number(bulan) - 1] +
+//           "\nTahun lahir: " + tahun +
+//           "\nNomor urut: " + nomor
+//         )
+
+// } dataPegawai();
+
+// function cariJuaraKelas() {
+//     const jumlahSiswa = 15;
+//     let daftarJuara = [];
+
+//     for (let i = 1; i <= jumlahSiswa; i++) {
+//         alert(`Masukkan data untuk Siswa ke-${i}`);
+
+//         // Input semua komponen persyaratan
+//         let nama = prompt(`Siswa ke-${i} - Masukkan Nama Siswa:`);
+//         let mtk = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Nilai MTK:`)) || 0;
+//         let indo = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Nilai B. Indonesia:`)) || 0;
+//         let ingg = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Nilai B. Inggris:`)) || 0;
+//         let dpk = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Nilai DPK:`)) || 0;
+//         let agama = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Nilai Agama:`)) || 0;
+//         let kehadiran = parseFloat(prompt(`Siswa ke-${i} (${nama}) - Persentase Kehadiran (0-100):`)) || 0;
+
+//         // Hitung total nilai dan rata-rata
+//         let totalNilai = mtk + indo + ingg + dpk + agama;
+//         let rataRata = totalNilai / 5;
+
+//         // Cek syarat: total minimal 475 dan kehadiran 100%
+//         if (totalNilai >= 475 && kehadiran === 100) {
+//             daftarJuara.push({
+//                 nama: nama,
+//                 total: totalNilai,
+//                 rataRata: rataRata,
+//                 kehadiran: kehadiran
+//             });
+//         }
+//     }
+
+//     // Tampilkan hasil akhir di Console
+//     console.log("=== HASIL SELEKSI JUARA KELAS ===");
+//     if (daftarJuara.length > 0) {
+//         // Urutkan juara berdasarkan total nilai tertinggi
+//         daftarJuara.sort((a, b) => b.total - a.total);
+//         console.table(daftarJuara);
+//     } else {
+//         console.log("Tidak ada siswa yang memenuhi syarat juara kelas.");
+//     }
+// }
+
+// // Jalankan fungsi
+// cariJuaraKelas();
+
+function hitungStatistikBilangan() {
+    const jumlahData = 20;
+
+    // Input bilangan pertama sebagai nilai patokan awal
+    let bilPertama = parseFloat(prompt("Masukkan bilangan ke-1:")) || 0;
+    let terbesar = bilPertama;
+    let terkecil = bilPertama;
+    let total = bilPertama;
+
+    // Perulangan untuk bilangan ke-2 sampai ke-20
+    for (let i = 2; i <= jumlahData; i++) {
+        let bil = parseFloat(prompt(`Masukkan bilangan ke-${i}:`)) || 0;
+        
+        total += bil;
+
+        if (bil > terbesar) {
+            terbesar = bil;
+        }
+        if (bil < terkecil) {
+            terkecil = bil;
+        }
+    }
+
+    let rataRata = total / jumlahData;
+
+    console.log(`Bilangan Terbesar : ${terbesar}`);
+    console.log(`Bilangan Terkecil : ${terkecil}`);
+    console.log(`Rata-rata         : ${rataRata}`);
+}
+
+hitungStatistikBilangan();
+
+
+
+function hitungangka (){
+   let totalData = 20
+   
+   let angkaAwal = parseFloat(prompt("Masukkan bilangan ke-1:")) || 0;
+   let terbesar = angkaAwal;
+   let terkecil = angkaAwal;
+   let total = angkaAwal;
+
+   for (let i = 2; i<=20; i++){
+    let bilangan = parseFloat(prompt("Masukan angka ke" + i))||0
+    
+    total += bil;
+
+    if (bil > terbesar){
+        terbesar  = bil;
+        if (bil > terkecil){
+            terkecil = bil;
+        }  
+    }
+   }
+    let rataRata = total / jumlahData;
+
+console.log ("bilangan terbesar : " + terbesar + "\n" )
+console.log ("bilangan terkecil : " + terkecil + "\n" )           
+console.log ("Rata rata : " + rataRata)            
+}
+    hitungangka (
+        
+    )
+
+
+
+    </script>
+</body>
+</html>

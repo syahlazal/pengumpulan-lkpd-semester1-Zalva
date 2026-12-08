@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //latihan no2//
+        function tahun (){
+            try{
+        for (let tahun = 1600; tahun <= 2404; tahun += 4 ){
+            if ((tahun % 4 ===  0 && tahun % 100 !== 0) || tahun % 400 == 0){
+                console.log (` tahun kabisat ${tahun}`)
+            } else {
+                console.log(`bukan tahun kabisat ${tahun}` )
+            }
+                }
+            }catch{
+                alert('error' + err.message)
+            } finally {
+            alert('terimakasih')
+            }
+}tahun ()
+
+//Latihan no 3//
+function saklar (){
+    try{
+        let saklar = prompt ("Masukan angka 1/0")
+        if (saklar == 1){
+            alert ("on")
+        }else{
+            alert ("of")
+        }
+    }catch{
+        alert ('error' + err.message)
+    } finally{
+        alert ("Terimakasih")
+    }
+}
+
+//let no 4//
+    function belanja (){
+        try{
+belanjaan = nama => {
+    let total = 0
+    for (i = 1; i <= 3; i++) {
+    let harga = Number(prompt(`masukan harga barang ${i}` ))
+    total += harga
+    }
+     let   diskon = total * 0.1
+    if (total > 100000){
+        let setelahdiskon = total - diskon ;
+    alert(`harga setelah diskon 10% ${setelahdiskon} nama: ${nama}`)    
+    }else{
+        alert(`ga diskon ${total}`)
+    }
+}
+    }catch{
+        alert ('error' + err.message)
+    }finally{
+        alert ("Terimakasih")
+    }
+}
+belanjaan("zalva")
+ // let no 5//
+ function gaji (){
+    try{
+    let jam = prompt ("Masukan jam")
+    if (jam <= 6){
+        alert ("gaji 100000")
+    }else if (jam == 6){
+        alert ("gaji 200000")
+    }else{
+        alert ("gaji 300000")
+    }
+}catch{
+    alert('error' + err.message)
+}finally{
+    alert("terimakasih")
+}
+ }  gaji () 
+
+
+// no 6//
+function air (){
+    try{
+    if (air <= 500.0){
+        alert ("aman")
+    }else if
+        (air > 500.1 && air <= 600.0){
+            alert ("waspada")
+    }else if (air > 600.1 && air <= 650.0){
+        alert ("siaga 1")
+    }else {
+        alert ("siaga 2")
+    }
+}catch{
+    alert ("error" + err.message)
+} finally{
+    alert ('Terimakasih')
+}
+}
+
+
+
+    </script>
+</body>
+</html>
